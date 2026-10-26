@@ -14,7 +14,7 @@ Over the summer months til now, I've experienced depression again, I've thought.
 
 
 
-"*What the fuck am I doing studying pure math? What's my other major? Shit, should've gone health or robotics... Things dont seem like they'll pan out the way I planned and hoped for...*". It makes biological sense why my mind would become fixate on status and network at this time; when this creature is truly hopeless, it must puff up its chest, attract those seeking to align with the (seemingly) powerful -> build a safety network... this creature no longer thinks it can do it alone, on its sole ability. Then I realize, this is how most everyone is operating. Most, by definition, are average, and know it. Really explains a lot about them.
+"*What the fuck am I doing trying to prove this differential map is a diffeomorphism? With all that's going on... Should've gone health or robotics... Things dont seem like they'll pan out the way I planned and hoped for...*". It makes biological sense why my mind would become fixate on status and network at this time; when this creature is truly hopeless, it must puff up its chest, attract those seeking to align with the (seemingly) powerful -> build a safety network... this creature no longer thinks it can do it alone, on its sole ability. Then I realize, this is how most everyone is operating. Most, by definition, are average, and know it. Really explains a lot about them.
 
 So it seems I've come to the masquerade as just myself (same with any other gifted and/or autistic individual. I'm just r4t4rded).
 
