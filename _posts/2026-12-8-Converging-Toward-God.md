@@ -16,7 +16,7 @@ Optimization itself is very inhuman. [For example, optimizing food for nutrition
 
 In anycase, now, I'm trying to do things for the sake of my humanity; optimizing for humanity... Rationality to do with biological drives may have brought us here, but we've picked up things along the way we're not ready to let go of. Ultimately, I think we're headed somewhere; there's a [limiting state](https://www.statisticshowto.com/limiting-distribution/) at the end of all this. Whether it is deterministic and set in motion with the big bang, or God ordained. In the former case, "we" takes on a different meaning: WE are the conscious universe. And wherever the universe is headed, and whether we are consequential or not, we're converging toward something (despite our understanding of entropy and that it is increasing).
 
-*Indeed, this is a departure from the [last entry](https://gomi0.net/2026/10/22/Parallel-Realities/). I hadn't done any of what I said there: It's not rational under success optimization, but is rational for my humanity :). *
+*Indeed, this is a departure from the [last entry](https://gomi0.net/2026/10/22/Parallel-Realities/). I hadn't done any of what I said there: It's not rational under success optimization, but is rational for my humanity :).*
 
 
 No matter how shit everything may be in our heads, the sun still rises every morning and the trees couldn't care less about the job market... for now...
