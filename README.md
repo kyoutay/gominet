@@ -1,5 +1,3 @@
-# gomi0.net
-
 Barebones personal blog powered by GitHub Pages and Jekyll.
 
 ## Adding a New Blog Post
