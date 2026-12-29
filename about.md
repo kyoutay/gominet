@@ -6,7 +6,7 @@ permalink: /about/
 
 <h1>About</h1>
 
-borborygymmy[at]memeware[dot]net
+borborygymmy[at]memeware[dot]net  
 Or niisama4242546[at]gmail[dot]com  (in case other server dies)
 
 <p><a href="{{ '/' | relative_url }}">&larr; back</a></p>
