@@ -6,6 +6,6 @@ permalink: /about/
 
 <h1>About</h1>
 
-niisama4242546[at]gmail[dot]com
+borborygymmy[at]memeware[dot]net
 
 <p><a href="{{ '/' | relative_url }}">&larr; back</a></p>
