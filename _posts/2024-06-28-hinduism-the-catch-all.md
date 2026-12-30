@@ -1,7 +1,8 @@
 ---
 title: "Hinduism the catch-all"
 date: 2024-06-28 23:32:17 -07:00
-tags: ["religion rambles"]
+tier: gomi
+tags: ["religion & philosophy"]
 ---
 
 All the main patterns in the famous world religions are present somewhere in Hinduism. Besides the direct offshoots, like Sikhism and Buddhism, Christianity, Islam, Judaism, Confucianism, and Taoism too find their ideas somewhere in Hinduism.

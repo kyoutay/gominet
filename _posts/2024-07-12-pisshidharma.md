@@ -1,7 +1,8 @@
 ---
 title: "Pisshidharma"
 date: 2024-07-12 01:51:26 -07:00
-tags: ["religion rambles"]
+tier: gomi
+tags: ["religion & philosophy"]
 ---
 
 Mahayana Buddhism spawned many branches that all more or less emphasize tangentially similar things. A certain variant made its way to China to be known as Ch’an, which made its way to Japan to be known as Zen. Mahayana itself already pulls away from all that Gautama has created Buddhism for, that is, in spite of the bhakti related Hindu things. Yet [Big Raft](http://plaza.ufl.edu/thuydoan/project2/history2.html#:~:text=Mahayana%20Develops%3A&text=Those%20who%20followed%20the%20new,was%20available%20to%20more%20people.) claims to hold onto some original sutras. 

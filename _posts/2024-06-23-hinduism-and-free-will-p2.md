@@ -1,7 +1,8 @@
 ---
 title: "Hinduism and Free Will p2"
 date: 2024-06-23 23:19:30 -07:00
-tags: ["religion rambles"]
+tier: ri
+tags: ["mind & determinism", "religion & philosophy"]
 ---
 
 I suppose it would be viewed as pretty depressing, the futility of it all, by most if Free Will didn’t exist in some form. Most people can acknowledge that all events have a predicate, but still in the end they still feel a sense of agency, a delusion. As such follows all the arguments for many religions out there. 

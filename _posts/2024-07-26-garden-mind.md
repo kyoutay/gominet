@@ -1,7 +1,8 @@
 ---
 title: "Garden Mind"
 date: 2024-07-26 01:00:21 -07:00
-tags: ["religion rambles"]
+tier: ri
+tags: ["mind & determinism", "religion & philosophy"]
 ---
 
 Living aloofly in ideals is self-deceit. Often times, these ideals are only things that are convenient to “think” about. “Think” in quotations because it’s not so much thinking as it is daydreaming. Where daydreaming is letting thoughts wander in and out of the mind, and thinking is purposefully directing cognition towards things fatiguing to concentrate on, and vetting those thoughts. When taking the daydream-like ponderings to be factual and correct, especially when paired with a weak intuition, everything becomes wrongfully simple. Because that’s what the brain seeks to do naturally, it equalizes tragedy and bliss. In other words, the world is too complex, and if the reigns are handed over to the subconscious to process it, it’ll make opaque the innumerable nuances which otherwise form our complex world. To these people, the world is as simple as they are. 

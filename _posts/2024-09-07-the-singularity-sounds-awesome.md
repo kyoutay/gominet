@@ -1,7 +1,8 @@
 ---
 title: "The Singularity Sounds Awesome"
 date: 2024-09-07 01:51:07 -07:00
-tags: ["living problems"]
+tier: ri
+tags: ["ego & detachment", "life meaning"]
 ---
 
 The feeling masturbating, problem-solving, reading, engaged in delightful conversation, and competition have in common is the silence of peripheral thoughts and the loss of time awareness. These effects come about from achieving a singular state of mind i.e. the mind is focused on one thing. 

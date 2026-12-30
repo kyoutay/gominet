@@ -1,7 +1,8 @@
 ---
 title: "Navigating noise and cognitive dissonance"
 date: 2025-09-25 18:09:29 -07:00
-tags: ["living problems"]
+tier: ki
+tags: ["ego & detachment", "life meaning"]
 ---
 
 For now, I have a life purpose/philosophy that I’m comfortable with. A blend of Kintaro from Golden Boy and Camus. But, to a lesser extent. A implementations of my strategy of learning and experiencing seem to be done on a higher degree than what I feel I’m capable of; or what I’m built for. The left mind-poison that we’re all equal simply isn’t true. The Bronze Age Pervert points this out, however, I believe we’re also not all built for his “exaltation of life”. I find what he says parallels some of what the Lit Nomad likes to say, which is, to seek large novel experiences rather than neutral or marginally more positive ones. He explains by drawing an analogy human tendencies when it comes to spending money: we need to increasingly spend more to extract the same amount of joy as we once did with smaller totals. Like building caffeine tolerance; you need increasingly large doses of caffeine to reap the same benefits as time goes on with its usage. Popular authorities on non-mainstream thoughts both complement and contradict how I want to steer my ship. I guess that’s what happens when you attempt to combine ancient Daoist philosophy with ways to navigate a highly stimulatory modern-world. 

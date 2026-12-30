@@ -1,7 +1,8 @@
 ---
 title: "The Doldrums"
 date: 2024-07-26 01:47:11 -07:00
-tags: ["mood"]
+tier: ki
+tags: ["emotions", "life meaning"]
 ---
 
 Tangentially related to the last Confucius bit, I’d like write to some personal feelings in this one.

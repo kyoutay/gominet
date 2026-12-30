@@ -1,11 +1,8 @@
 ---
-
 title: "Parallel Realities"
-
 date: 2026-10-22 01:26:00 -07:00
-
-tags: ["mood", "living problems", "AI"]
-
+tier: ki
+tags: ["AI", "emotions", "life meaning"]
 ---
 
 

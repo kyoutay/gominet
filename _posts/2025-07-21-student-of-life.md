@@ -1,7 +1,8 @@
 ---
 title: "Student of life"
 date: 2025-07-21 22:10:17 -07:00
-tags: ["general", "models of human life", "mood"]
+tier: ki
+tags: ["life meaning"]
 ---
 
 In [adult quickie](https://gomi0.net/2025/06/28/adulthood-quickie/), I mention having to force yourself to interpret your the world differently as a means of coping.  While one may find themselves naturally miserable, it may not be the correct view to have with respect to their hand. Intuitive or natural is not always correct and will lead to more wrong conclusions if one refuses to update their schemas with experiences. Trying to extrapolate a world in which you have incomplete data is likely a faulty model. 

@@ -1,7 +1,8 @@
 ---
 title: "Dukkie buddhism"
 date: 2024-07-03 13:28:19 -07:00
-tags: ["religion rambles"]
+tier: gomi
+tags: ["religion & philosophy"]
 ---
 
 It’s interesting to read about original buddhism and to see all the perverse forms that have sprung forth from it. Original buddhism was very empirical and practical in nature,  so much so that, in my opinion, those who couldn’t digest it in its entirety felt the need to create rituals and rationalize ominous practices that, in objective effect, shove a middle finger in mr. gautama’s face. Not that he’d care though.

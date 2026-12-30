@@ -5,57 +5,127 @@ layout: default
 
 <ul class="post-list" id="post-list">
   {% for post in site.posts %}
-    <li data-tags="{{ post.tags | join: ',' }}">
+    <li data-tier="{{ post.tier | default: 'gomi' | escape }}" data-tags="{{ post.tags | join: ',' | escape }}">
       <span>{{ post.date | date: "%Y-%m-%d" }}</span> &mdash;
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.tier %} <span class="post-tier">[{{ post.tier }}]</span>{% endif %}
     </li>
   {% endfor %}
 </ul>
 
+<p id="empty-status" style="display: none;"></p>
+
 <script>
   (function() {
+    var baseUrl = '{{ "/" | relative_url }}';
+    var tierDescriptions = {
+      ri: 'ri (理) — principled, examined ideas',
+      ki: 'ki (気) — shorter, felt, personal reflections',
+      gomi: 'gomi (ゴミ) — logs, scraps, early rambles, misc'
+    };
+
+    var navLinks = document.querySelectorAll('#tier-nav a[data-tier]');
+    var tagSelect = document.getElementById('tag-select');
+    var status = document.getElementById('filter-status');
+    var emptyStatus = document.getElementById('empty-status');
+    var items = document.querySelectorAll('#post-list li');
+
+    function buildUrl(tier, tag) {
+      var parts = [];
+      if (tier) parts.push('tier=' + encodeURIComponent(tier));
+      if (tag) parts.push('tag=' + encodeURIComponent(tag));
+      return parts.length ? (baseUrl + '?' + parts.join('&')) : baseUrl;
+    }
+
     function applyFilter() {
       var params = new URLSearchParams(window.location.search);
+      var activeTier = params.get('tier') || '';
       var activeTag = params.get('tag') || '';
 
-      var navLinks = document.querySelectorAll('#tag-nav a[data-tag]');
       navLinks.forEach(function(link) {
-        if (link.getAttribute('data-tag') === activeTag) {
+        if (link.getAttribute('data-tier') === activeTier) {
           link.classList.add('active');
         } else {
           link.classList.remove('active');
         }
       });
 
-      var status = document.getElementById('filter-status');
-      var items = document.querySelectorAll('#post-list li');
+      if (tagSelect) {
+        tagSelect.value = activeTag;
+      }
 
-      if (activeTag) {
-        status.textContent = 'Posts tagged "' + activeTag + '":';
+      var visibleCount = 0;
+      items.forEach(function(item) {
+        var tier = item.getAttribute('data-tier') || '';
+        var tags = (item.getAttribute('data-tags') || '').split(',');
+        var tierMatch = !activeTier || tier === activeTier;
+        var tagMatch = !activeTag || tags.indexOf(activeTag) !== -1;
+
+        if (tierMatch && tagMatch) {
+          item.style.display = '';
+          visibleCount++;
+        } else {
+          item.style.display = 'none';
+        }
+
+        var badge = item.querySelector('.post-tier');
+        if (badge) {
+          badge.style.display = activeTier ? 'none' : '';
+        }
+      });
+
+      if (activeTier && activeTag) {
+        status.textContent = (tierDescriptions[activeTier] || activeTier) + ' | topic: "' + activeTag + '"';
         status.style.display = 'block';
-
-        items.forEach(function(item) {
-          var tags = (item.getAttribute('data-tags') || '').split(',');
-          item.style.display = (tags.indexOf(activeTag) === -1) ? 'none' : '';
-        });
+      } else if (activeTier) {
+        status.textContent = tierDescriptions[activeTier] || activeTier;
+        status.style.display = 'block';
+      } else if (activeTag) {
+        status.textContent = 'Topic: "' + activeTag + '"';
+        status.style.display = 'block';
       } else {
         status.style.display = 'none';
-        items.forEach(function(item) {
-          item.style.display = '';
-        });
+      }
+
+      if (visibleCount === 0) {
+        emptyStatus.textContent = '';
+        emptyStatus.appendChild(document.createTextNode('No posts match this filter. '));
+        if (activeTier && activeTag) {
+          var showAllLink = document.createElement('a');
+          showAllLink.href = buildUrl('', activeTag);
+          showAllLink.textContent = 'Show all "' + activeTag + '" posts';
+          showAllLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.history.pushState({ tier: '', tag: activeTag }, '', buildUrl('', activeTag));
+            applyFilter();
+          });
+          emptyStatus.appendChild(showAllLink);
+        }
+        emptyStatus.style.display = 'block';
+      } else {
+        emptyStatus.style.display = 'none';
       }
     }
 
-    var navLinks = document.querySelectorAll('#tag-nav a[data-tag]');
     navLinks.forEach(function(link) {
       link.addEventListener('click', function(e) {
         e.preventDefault();
-        var tag = link.getAttribute('data-tag');
-        var newUrl = tag ? ('/?tag=' + encodeURIComponent(tag)) : '/';
-        window.history.pushState({ tag: tag }, '', newUrl);
+        var tier = link.getAttribute('data-tier');
+        var newUrl = buildUrl(tier, '');
+        window.history.pushState({ tier: tier, tag: '' }, '', newUrl);
         applyFilter();
       });
     });
+
+    if (tagSelect) {
+      tagSelect.addEventListener('change', function() {
+        var params = new URLSearchParams(window.location.search);
+        var activeTier = params.get('tier') || '';
+        var tag = tagSelect.value;
+        var newUrl = buildUrl(activeTier, tag);
+        window.history.pushState({ tier: activeTier, tag: tag }, '', newUrl);
+        applyFilter();
+      });
+    }
 
     window.addEventListener('popstate', applyFilter);
     applyFilter();

@@ -1,7 +1,8 @@
 ---
 title: "Personal Revelation"
 date: 2024-09-10 03:54:57 -07:00
-tags: ["living problems", "mood"]
+tier: ki
+tags: ["mind & determinism", "religion & philosophy"]
 ---
 
 I had a revelation about myself a few minutes ago. It’s pushing 4am and Im tired so this probably wont be very coherent

@@ -1,7 +1,8 @@
 ---
 title: "Didn’t do much today"
 date: 2024-06-17 22:45:05 -07:00
-tags: ["mood"]
+tier: gomi
+tags: ["emotions", "slice of life"]
 ---
 
 So far this summer, I’ve been waking around 8-9. I had to wake up at 7 this morning to run some errands, which lead to a cascade of excuses for reasons why I could delay my daily learning until noon, then until after lunch, then until after a short nap (which unsurprisingly went for much longer than short), then once the sun sets so the heat radiating from my computer doesn’t affect my attention, then after dinner once I’ve got some food in me, then after my post meal lethargy, and then now it’s 10pm and I’m writing this in lieu of studying the tab to the left of this one. And listening to rock music made by depressed people neither helps with my will nor energy levels… 

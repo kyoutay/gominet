@@ -1,7 +1,8 @@
 ---
 title: "Dumb utilitarian brain"
 date: 2024-06-17 00:08:06 -07:00
-tags: ["mood"]
+tier: gomi
+tags: ["emotions", "slice of life"]
 ---
 
 For the sake of understanding is enough for me, intellectually. But that isn’t enough to make my body follow through. My brain and body are annoyingly misaligned most of the time.

@@ -1,7 +1,8 @@
 ---
 title: "Apostolic shenanigans"
 date: 2024-07-09 01:47:45 -07:00
-tags: ["religion rambles"]
+tier: gomi
+tags: ["mind & determinism", "religion & philosophy"]
 ---
 
 I’ve relapsed into a little period of hedonism the past few days, not entirely, but a much stronger ratio of comforting indulging : intellectual fulfillment. At times, after too much bed rotting, my frontal lobe kicks into gear and forces me up and into a book or math problems. What I’d like to note here is the ridiculous palpable difference in brain states when switching between two situations so quickly. Pleasure/enjoyment brain-mode seems to disregard detail and gaslights itself into thinking it’s thinking. Going between modes, the effect from the preceding mode on the brain always lingers for a bit. Brainiac to pleasure feels like an insult. Pleasure to brainiac feels humbling, in the worst way.

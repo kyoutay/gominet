@@ -24,14 +24,30 @@
     }
     nav {
       margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 10px;
     }
     nav a {
-      margin-right: 10px;
+      margin-right: 0;
     }
     nav a.active {
       font-weight: bold;
       text-decoration: none;
       color: #000;
+    }
+    nav .nav-sep {
+      color: #aaa;
+    }
+    nav select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 1px 4px;
+      cursor: pointer;
     }
     ul.post-list {
       list-style: none;
@@ -39,6 +55,15 @@
     }
     ul.post-list li {
       margin-bottom: 8px;
+    }
+    .post-tier {
+      color: #777;
+      font-size: 0.85em;
+      margin-left: 4px;
+    }
+    #filter-status, #empty-status {
+      color: #555;
+      font-size: 0.95em;
     }
     .post-meta {
       color: #555;
@@ -63,19 +88,41 @@
     <a href="{{ '/' | relative_url }}">
       <img src="{{ '/header.png' | relative_url }}" alt="header">
     </a>
-    <nav id="tag-nav">
-      <a href="{{ '/' | relative_url }}" data-tag="">all</a>
+    <nav id="tier-nav">
+      <a href="{{ '/' | relative_url }}" data-tier="">all</a>
+      <a href="{{ '/?tier=ri' | relative_url }}" data-tier="ri">ri</a>
+      <a href="{{ '/?tier=ki' | relative_url }}" data-tier="ki">ki</a>
+      <a href="{{ '/?tier=gomi' | relative_url }}" data-tier="gomi">gomi</a>
+      <span class="nav-sep">|</span>
+      <select id="tag-select" aria-label="Filter by topic">
+        <option value="">topics</option>
+        {% assign sorted_tags = site.tags | sort %}
+        {% for tag in sorted_tags %}
+          {% assign tag_name = tag[0] %}
+          {% assign tag_count = tag[1].size %}
+          <option value="{{ tag_name | escape }}">{{ tag_name }} ({{ tag_count }})</option>
+        {% endfor %}
+      </select>
+      <span class="nav-sep">|</span>
       <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>about</a>
-      {% assign sorted_tags = site.tags | sort %}
-      {% for tag in sorted_tags %}
-        {% assign tag_name = tag[0] %}
-        <a href="{{ '/?tag=' | append: tag_name | relative_url }}" data-tag="{{ tag_name }}">{{ tag_name }}</a>
-      {% endfor %}
     </nav>
   </header>
 
   <main>
     {{ content }}
   </main>
+
+  <script>
+    (function() {
+      var tagSelect = document.getElementById('tag-select');
+      if (tagSelect && !document.getElementById('post-list')) {
+        tagSelect.addEventListener('change', function() {
+          var tag = tagSelect.value;
+          var base = '{{ "/" | relative_url }}';
+          window.location.href = tag ? (base + '?tag=' + encodeURIComponent(tag)) : base;
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

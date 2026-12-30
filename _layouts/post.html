@@ -5,10 +5,14 @@ layout: default
   <h1>{{ page.title }}</h1>
   <p class="post-meta">
     {{ page.date | date: "%Y-%m-%d" }}
+    {% if page.tier %}
+      | <a href="{{ '/?tier=' | append: page.tier | relative_url }}">{{ page.tier }}</a>
+    {% endif %}
     {% if page.tags and page.tags.size > 0 %}
-      | tags:
+      | topics:
       {% for tag in page.tags %}
-        <a href="{{ '/?tag=' | append: tag | relative_url }}">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}
+        {% assign encoded_tag = tag | url_encode %}
+        <a href="{{ '/?tag=' | append: encoded_tag | relative_url }}">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}
       {% endfor %}
     {% endif %}
   </p>

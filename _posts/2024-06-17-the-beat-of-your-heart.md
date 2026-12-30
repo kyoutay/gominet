@@ -1,7 +1,8 @@
 ---
 title: "The beat of your heart"
 date: 2024-06-17 00:55:06 -07:00
-tags: ["religion rambles"]
+tier: ri
+tags: ["mind & determinism", "religion & philosophy"]
 ---
 
 I’m slowly working through The World’s Religions, so most of the posts this summer will contain some element of it…
