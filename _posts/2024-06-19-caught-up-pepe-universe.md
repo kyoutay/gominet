@@ -2,7 +2,7 @@
 title: "Caught up, pepe universe"
 date: 2024-06-19 22:03:31 -07:00
 tier: gomi
-tags: ["religion & philosophy", "slice of life"]
+tags: ["religion & philosophical", "slice of life"]
 ---
 
 I’ve dunnit, I’ve caught up with my 2 day deficit in addition to doing today’s reading and learning.

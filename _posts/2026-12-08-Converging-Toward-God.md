@@ -2,7 +2,7 @@
 title: "Converging Toward God"
 date: 2026-12-8 11:21:00 -07:00
 tier: ki
-tags: ["AI", "life meaning", "religion & philosophy"]
+tags: ["AI", "life meaning", "religion & philosophical"]
 ---
 
 

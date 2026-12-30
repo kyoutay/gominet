@@ -9,7 +9,7 @@ layout: default
       | <a href="{{ '/?tier=' | append: page.tier | relative_url }}">{{ page.tier }}</a>
     {% endif %}
     {% if page.tags and page.tags.size > 0 %}
-      | topics:
+      | tags:
       {% for tag in page.tags %}
         {% assign encoded_tag = tag | url_encode %}
         <a href="{{ '/?tag=' | append: encoded_tag | relative_url }}">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}

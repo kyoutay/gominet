@@ -2,7 +2,7 @@
 title: "Homunculus and Hinduism"
 date: 2024-06-16 01:19:52 -07:00
 tier: gomi
-tags: ["ego & detachment", "religion & philosophy"]
+tags: ["ego & detachment", "religion & philosophical"]
 ---
 
 This one is a short thought, but it’s so cool seeing my entries pop up on the site that Im going to do one more before I sleep. So, excitement precedes profundity here. 

@@ -2,7 +2,7 @@
 title: "Readjusting the mind’s eye"
 date: 2024-09-29 17:48:15 -07:00
 tier: ki
-tags: ["ego & detachment", "religion & philosophy"]
+tags: ["ego & detachment", "religion & philosophical"]
 ---
 
 “If you want to study the stars after being in a brightly lit room, you must wait… There must be similar periods of waiting if the focal length of the mind is to readjust, withdrawing from the world’s glare to the internal recesses of the mind” – Huston Smith. I take the world’s glare to be the inefficient bickering, show, ego, worry… products of an uneasy mind. Internal recesses of the mind is aligning with the infinity abound around. Hinduism proposes a simple exercise to help readjust the mental eye inwards (and outward in the sense just above): viewing oneself in the third person. This is revolutionary initially, but eventually becomes soured with the usual human troubles with accustomation. I’d like to share a more powerful technique that seems more resistant. 

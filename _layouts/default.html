@@ -56,11 +56,6 @@
     ul.post-list li {
       margin-bottom: 8px;
     }
-    .post-tier {
-      color: #777;
-      font-size: 0.85em;
-      margin-left: 4px;
-    }
     #filter-status, #empty-status {
       color: #555;
       font-size: 0.95em;
@@ -94,15 +89,17 @@
       <a href="{{ '/?tier=ki' | relative_url }}" data-tier="ki">ki</a>
       <a href="{{ '/?tier=gomi' | relative_url }}" data-tier="gomi">gomi</a>
       <span class="nav-sep">|</span>
-      <select id="tag-select" aria-label="Filter by topic">
-        <option value="">topics</option>
-        {% assign sorted_tags = site.tags | sort %}
-        {% for tag in sorted_tags %}
-          {% assign tag_name = tag[0] %}
-          {% assign tag_count = tag[1].size %}
-          <option value="{{ tag_name | escape }}">{{ tag_name }} ({{ tag_count }})</option>
-        {% endfor %}
-      </select>
+      <span class="tag-dropdown">
+        <label for="tag-select">Finer Tags: </label><select id="tag-select" aria-label="Filter by tag">
+          <option value="">tags</option>
+          {% assign sorted_tags = site.tags | sort %}
+          {% for tag in sorted_tags %}
+            {% assign tag_name = tag[0] %}
+            {% assign tag_count = tag[1].size %}
+            <option value="{{ tag_name | escape }}">{{ tag_name }} ({{ tag_count }})</option>
+          {% endfor %}
+        </select>
+      </span>
       <span class="nav-sep">|</span>
       <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>about</a>
     </nav>

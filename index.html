@@ -7,7 +7,7 @@ layout: default
   {% for post in site.posts %}
     <li data-tier="{{ post.tier | default: 'gomi' | escape }}" data-tags="{{ post.tags | join: ',' | escape }}">
       <span>{{ post.date | date: "%Y-%m-%d" }}</span> &mdash;
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.tier %} <span class="post-tier">[{{ post.tier }}]</span>{% endif %}
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     </li>
   {% endfor %}
 </ul>
@@ -18,9 +18,9 @@ layout: default
   (function() {
     var baseUrl = '{{ "/" | relative_url }}';
     var tierDescriptions = {
-      ri: 'ri (理) — principled, examined ideas',
-      ki: 'ki (気) — shorter, felt, personal reflections',
-      gomi: 'gomi (ゴミ) — logs, scraps, early rambles, misc'
+      ri: 'Posts tagged ri:',
+      ki: 'Posts tagged ki:',
+      gomi: 'Posts tagged gomi:'
     };
 
     var navLinks = document.querySelectorAll('#tier-nav a[data-tier]');
@@ -66,21 +66,16 @@ layout: default
         } else {
           item.style.display = 'none';
         }
-
-        var badge = item.querySelector('.post-tier');
-        if (badge) {
-          badge.style.display = activeTier ? 'none' : '';
-        }
       });
 
       if (activeTier && activeTag) {
-        status.textContent = (tierDescriptions[activeTier] || activeTier) + ' | topic: "' + activeTag + '"';
+        status.textContent = (tierDescriptions[activeTier] || activeTier).replace(/:$/, '') + ' | tag: "' + activeTag + '"';
         status.style.display = 'block';
       } else if (activeTier) {
         status.textContent = tierDescriptions[activeTier] || activeTier;
         status.style.display = 'block';
       } else if (activeTag) {
-        status.textContent = 'Topic: "' + activeTag + '"';
+        status.textContent = 'Posts tagged "' + activeTag + '":';
         status.style.display = 'block';
       } else {
         status.style.display = 'none';
